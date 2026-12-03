@@ -2,7 +2,20 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/thankyou", "destination": "/thankyou.html" },
-    { "source": "/vsl", "destination": "/vsl.html" }
-  ]
+    {
+      "source": "/thankyou",
+      "destination": "/thankyou.html"
+    },
+    {
+      "source": "/vsl",
+      "destination": "/vsl.html"
+    },
+    {
+      "source": "/life-on-autopilot",
+      "destination": "/life-on-autopilot/index.html"
+    }
+  ],
+  "git": {
+    "deploymentEnabled": false
+  }
 }
