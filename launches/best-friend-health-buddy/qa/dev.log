@@ -1,0 +1,23 @@
+▲ Next.js 16.3.5 (Turbopack)
+- Local:         http://localhost:3456
+- Network:       http://192.168.0.115:3456
+- Environments: .env.local
+✓ Ready in 229ms
+✓ Running next.config.ts took 1301ms
+
+✓ Generated AGENTS.md and CLAUDE.md for AI agents. Set `agentRules: false` in next.config to disable.
+/*! 🌼 daisyUI 5.7.42 */
+ GET / 200 in 1507ms (next.js: 1368ms, application-code: 140ms)
+ GET / 200 in 121ms (next.js: 37ms, application-code: 83ms)
+ GET / 200 in 79ms (next.js: 1.5ms, application-code: 77ms)
+ GET / 200 in 81ms (next.js: 2ms, application-code: 79ms)
+ GET / 200 in 222ms (next.js: 6ms, application-code: 216ms)
+ GET / 200 in 72ms (next.js: 1.8ms, application-code: 70ms)
+ GET / 200 in 73ms (next.js: 1.4ms, application-code: 71ms)
+ GET / 200 in 157ms (next.js: 54ms, application-code: 103ms)
+ GET /vsl 200 in 304ms (next.js: 273ms, application-code: 31ms)
+ GET /thank-you 200 in 182ms (next.js: 123ms, application-code: 59ms)
+ GET /thank-you 200 in 44ms (next.js: 1.8ms, application-code: 43ms)
+ POST /api/access 200 in 116ms (next.js: 104ms, application-code: 12ms)
+ GET /thank-you 200 in 19ms (next.js: 3ms, application-code: 17ms)
+[?25h

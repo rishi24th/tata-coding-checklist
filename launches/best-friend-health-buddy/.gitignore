@@ -1,0 +1,11 @@
+.secrets
+node_modules
+.next
+.vercel
+.env*
+*.tsbuildinfo
+qa/pdf-renders
+vsl-video/out
+vsl-video/public/audio
+vsl-video/voice/gemini
+vsl-video/node_modules

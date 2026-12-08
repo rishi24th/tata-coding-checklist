@@ -1,0 +1,257 @@
+{
+  "generatedAt": "2026-10-16T12:33:47.280Z",
+  "base": "https://best-friend-health-buddy.vercel.app",
+  "report": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "Best Friend Health Buddy: a friendly daily health check-in for adults over 50",
+      "h1": "Hi there. Ready for your 60-second health check-in?",
+      "h1Count": 1,
+      "overflow": 0,
+      "missingImages": [],
+      "emptyLinks": 0,
+      "unlabeledControls": 0,
+      "unnamedButtons": 0
+    },
+    {
+      "skipLinkWorks": true
+    },
+    {
+      "primaryCtaAboveFold": true
+    },
+    {
+      "path": "/vsl",
+      "status": 200,
+      "title": "Free video: three simple ways to keep on top of your health | Best Friend Health Buddy",
+      "h1": "“Did I take it?” Three simple ways to keep on top of your health, a minute a day.",
+      "h1Count": 1,
+      "overflow": 0,
+      "missingImages": [],
+      "emptyLinks": 0,
+      "unlabeledControls": 0,
+      "unnamedButtons": 0
+    },
+    {
+      "path": "/thank-you",
+      "status": 200,
+      "title": "Members area | Best Friend Health Buddy",
+      "h1": "Thank you. Your buddy is one code away.",
+      "h1Count": 1,
+      "overflow": 0,
+      "missingImages": [],
+      "emptyLinks": 0,
+      "unlabeledControls": 0,
+      "unnamedButtons": 0
+    },
+    {
+      "wrongCodeRefused": true
+    },
+    {
+      "correctCodeAccepted": true
+    },
+    {
+      "checkinDetail": {
+        "said": "Good. A steady day is a good day.",
+        "water": "3",
+        "streak": "1",
+        "after": "All done, Margaret. That’s day one of your streak. See you tomorrow."
+      }
+    },
+    {
+      "checkinSetupAndComplete": true
+    },
+    {
+      "calendarReminderDownloads": true
+    },
+    {
+      "weeklySummaryPrints": true
+    },
+    {
+      "bpDetail": {
+        "nhs": "142/88: High for a home reading (135/85 or more)The NHS coun",
+        "severe": "185/121: Very high: above 180/120Sit quietly for a few minut",
+        "aha": "132/78: High blood pressure, stage 1130-139 or 80-89 is stag",
+        "count": "3"
+      }
+    },
+    {
+      "bpReadingClassified": true
+    },
+    {
+      "bpReportPrints": true
+    },
+    {
+      "medsDetail": {
+        "doses": "1 of 1 doses taken",
+        "refill": "5 tablets on Oct 16 at 1 a day last until about Wednesday, October 21. Order your refill n"
+      }
+    },
+    {
+      "medsAddTickRefill": true
+    },
+    {
+      "pillChartPrints": true
+    },
+    {
+      "journalSaves": true
+    },
+    {
+      "visitDetail": {
+        "picked": "1 picked.",
+        "has": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "visitSheetPullsRecords": true
+    },
+    {
+      "emergencySheetFills": true
+    },
+    {
+      "safetyChecklistCounts": true
+    },
+    {
+      "waistRatioCalculated": true
+    },
+    {
+      "toolStatePersistsAfterReload": true
+    },
+    {
+      "downloadLinks": 6,
+      "downloadCountOk": true
+    },
+    {
+      "download": "/downloads/bfhb-blood-pressure-pulse-log.pdf",
+      "status": 200,
+      "downloadOk": true
+    },
+    {
+      "download": "/downloads/bfhb-pill-chart.pdf",
+      "status": 200,
+      "downloadOk": true
+    },
+    {
+      "download": "/downloads/bfhb-daily-health-journal.pdf",
+      "status": 200,
+      "downloadOk": true
+    },
+    {
+      "download": "/downloads/bfhb-what-to-ask-my-doctor.pdf",
+      "status": 200,
+      "downloadOk": true
+    },
+    {
+      "download": "/downloads/bfhb-fridge-emergency-sheet.pdf",
+      "status": 200,
+      "downloadOk": true
+    },
+    {
+      "download": "/downloads/bfhb-home-safety-checklist.pdf",
+      "status": 200,
+      "downloadOk": true
+    },
+    {
+      "landingDemoReacts": true
+    },
+    {
+      "buyLinks": 4
+    },
+    {
+      "buyButtonsGoToStripe": true
+    },
+    {
+      "landingShowsPriceAndValue": true
+    },
+    {
+      "vslHasNoPrice": true
+    },
+    {
+      "path": "/",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/vsl",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/thank-you",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/thank-you#Buddy check-in",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/thank-you#Blood pressure log",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/thank-you#Medicines",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/thank-you#Health journal",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/thank-you#Doctor visit prep",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/thank-you#Emergency sheet",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/thank-you#Home safety",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/thank-you#Waist & weight",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "path": "/",
+      "viewport": "1024x768",
+      "overflow": 0,
+      "bubbleOverlapsCta": 0,
+      "bubbleClear": true
+    },
+    {
+      "path": "/vsl",
+      "viewport": "1024x768",
+      "overflow": 0,
+      "bubbleOverlapsCta": 0,
+      "bubbleClear": true
+    },
+    {
+      "path": "/thank-you",
+      "viewport": "1024x768",
+      "overflow": 0,
+      "bubbleOverlapsCta": 0,
+      "bubbleClear": true
+    },
+    {
+      "path": "/",
+      "viewport": "720x450",
+      "overflow": 0
+    }
+  ],
+  "errors": []
+}

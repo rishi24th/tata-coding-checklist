@@ -1,0 +1,21 @@
+## Best Friend Health Buddy (client: senior-health YouTube channel, name withheld)
+
+- Shipped: 2026-10-16
+- URL: https://best-friend-health-buddy.vercel.app
+- Audience: US/UK adults 50+ (many 60-75) managing everyday health (blood pressure, medicines, sleep, weight, doctor visits, loneliness); not tech-savvy, many with weaker eyesight
+- Reference: ref-C "Nixtio" assistant screen (structure only: friendly app hero, mascot peeking over soft white cards with a speech bubble, a prompt-bar panel with pill chips). No reference screenshot for colour; Figma step skipped per the batch brief. Deliberately a different brand from Stick With It (which used ref-C in lavender/periwinkle with a stickman and a side rail)
+- Reading this as: a friendly health-check-in app screen for over-50s, with a warm, reassuring language built on a floating app frame with a top bar (no side rail) + circular motifs + duotone blocks on cream + a warm neutral with a cool deep-teal accent
+- Layout spine: floating 44px app frame holding top bar + hero (greeting headline, "My day so far" example card at xl, Buddy peeking over three white cards, a check-in bar with mood faces and habit chips), then a band stack on cream with a bento product grid (product 01 spans two columns) and deep-teal duotone blocks for the mechanism and the offer
+- Shape system: circular motifs by role: round Buddy, round mood faces, round number tokens, conic streak rings, fully pill buttons and chips (58px tall), 28px cards, 36-44px frames and panels
+- Surface treatment: cream canvas (#FAF3E8) with a paper frame (#FFFDF8), white cards with warm long shadows, two blurred glows (peach top-right, mint bottom-left), sand panels (#F3E8D8), deep-teal duotone blocks (#0E4F4B) with white text
+- Type strategy: Fredoka (rounded geometric display, 600) over Atkinson Hyperlegible Next (Braille Institute typeface for low vision) at 19px body; two-tone greeting headline (coral-ink "Hi there." + ink); both self-hosted (next/font/local); same pair in every PDF
+- Colour architecture: warm neutral with a cool accent: cream / paper / sand neutrals, deep teal #0E4F4B for every action (white text 9.4:1), coral #EC6A4F decorative only (the heart), coral-ink #A93A22 for highlighted words (6.3:1), mint #E0F2EE tints; body ink #1B2B29 (13.4:1 on cream) and #3D4F4C secondary (7.9:1), so body text meets AAA; no light-grey text
+- Imagery language: flat vector character illustration. Buddy, a hand-authored SVG character (round teal body, curl on top, cream tummy with a coral heart, rosy cheeks) in 4 poses (stand, wave, cheer, peek) x 7 moods; five round mood faces; a hand-drawn 2px stroke icon set. No photos, no AI images
+- Motion signature: character animation. Buddy blinks every ~5s, the heart pulses, the arm waves, the peek pose sways, Buddy changes face as you answer and cheers with floating hearts on a finished check-in; hover lift on cards; all off under prefers-reduced-motion
+- Dials: variance 5, motion 5, density 4 (older audience: big type, 56-62px targets, one question at a time, lots of air)
+- Signature element: Buddy and the mood-face row. The same five faces (Great, Good, Okay, Low, Rough) appear in the hero demo, the daily check-in, the journal, the week strip, the weekly doctor summary and the printable 30-day check-in sheet; Buddy reacts to whichever face you tap
+- Charts: BP line chart uses #008C7E (systolic, circles) and #C24E2C (diastolic, squares), validated with the dataviz validator (all checks pass), dashed reference line at 120/80 (AHA) or 135/85 (NHS), legend + direct end labels + hover readout + table view
+- Note: Atkinson Hyperlegible Next uses a slashed zero by design (helps low-vision readers tell 0 from O); it reads as "Ø" at a glance, so prices and big numerals use Fredoka (`.bf-num`)
+- Note: a CSS `transform` animation on an SVG `<g>` overrides its `transform` attribute, so the pulsing heart jumped to the SVG origin. Wrap it: outer `<g transform=...>`, inner `<g class="pulse">`
+- Note: an unlayered `.flex > * { min-width: 0 }` beats every Tailwind `min-w-*` utility; keep such resets in `@layer base`
+- Note: `vercel link` rewrote `.env.local` with only `VERCEL_OIDC_TOKEN`, wiping the local access-code vars; re-write them after linking

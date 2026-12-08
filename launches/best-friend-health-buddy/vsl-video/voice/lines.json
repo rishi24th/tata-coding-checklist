@@ -1,0 +1,1525 @@
+[
+ {
+  "text": "You're sitting in the car outside the doctor's surgery.",
+  "section": "HOOK",
+  "tag": "title",
+  "id": 0
+ },
+ {
+  "text": "The appointment is over.",
+  "section": "HOOK",
+  "id": 1
+ },
+ {
+  "text": "And right there, with your hand on the key, you remember the thing you meant to ask.",
+  "section": "HOOK",
+  "id": 2
+ },
+ {
+  "text": "Or it's half past ten in the morning, and you're standing in the kitchen looking at the pill box, thinking... did I take it?",
+  "section": "HOOK",
+  "id": 3
+ },
+ {
+  "text": "I think I took it.",
+  "section": "HOOK",
+  "id": 4
+ },
+ {
+  "text": "And under all of that there's a quieter worry.",
+  "section": "HOOK",
+  "id": 5
+ },
+ {
+  "text": "One you might not have said out loud.",
+  "section": "HOOK",
+  "id": 6
+ },
+ {
+  "text": "Maybe I'm not keeping on top of my health the way I should.",
+  "section": "HOOK",
+  "id": 7
+ },
+ {
+  "text": "Maybe I'm slipping.",
+  "section": "HOOK",
+  "id": 8
+ },
+ {
+  "text": "I want to tell you that worry is mostly wrong.",
+  "section": "HOOK",
+  "id": 9
+ },
+ {
+  "text": "And in this video I'm going to give you three simple techniques you can start tomorrow morning, for free, whether you ever buy anything from me or not.",
+  "section": "HOOK",
+  "id": 10
+ },
+ {
+  "text": "Then I'll show you a little card.",
+  "section": "HOOK",
+  "id": 11
+ },
+ {
+  "text": "Three lines, written before every appointment, and one simple move at the start of the visit that changes how much of those ten minutes is about you.",
+  "section": "HOOK",
+  "id": 12
+ },
+ {
+  "text": "Stay for that one, because it may be the most useful minute in this whole video.",
+  "section": "HOOK",
+  "id": 13
+ },
+ {
+  "text": "And right at the end, I'll be honest with you about where the paper version stops working, and what I built to fix that.",
+  "section": "HOOK",
+  "id": 14
+ },
+ {
+  "text": "Let me describe a normal week, and you tell me if it sounds familiar.",
+  "section": "SECTION ONE",
+  "tag": "title",
+  "id": 15
+ },
+ {
+  "text": "Monday, the blood pressure monitor comes out.",
+  "section": "SECTION ONE",
+  "id": 16
+ },
+ {
+  "text": "You take a reading, you look at the numbers, and you mean to write them down.",
+  "section": "SECTION ONE",
+  "id": 17
+ },
+ {
+  "text": "Tuesday you forget.",
+  "section": "SECTION ONE",
+  "id": 18
+ },
+ {
+  "text": "By Thursday the readings live in your head, roughly.",
+  "section": "SECTION ONE",
+  "id": 19
+ },
+ {
+  "text": "There's a tablet in the morning, maybe one at night, maybe four or five of them in total now.",
+  "section": "SECTION ONE",
+  "id": 20
+ },
+ {
+  "text": "Some with food, some without.",
+  "section": "SECTION ONE",
+  "id": 21
+ },
+ {
+  "text": "And the refill always seems to run out on a Saturday.",
+  "section": "SECTION ONE",
+  "id": 22
+ },
+ {
+  "text": "Then the appointment comes.",
+  "section": "SECTION ONE",
+  "id": 23
+ },
+ {
+  "text": "Ten minutes.",
+  "section": "SECTION ONE",
+  "id": 24
+ },
+ {
+  "text": "The doctor asks how things have been, and your mind goes blank.",
+  "section": "SECTION ONE",
+  "id": 25
+ },
+ {
+  "text": "You say fine.",
+  "section": "SECTION ONE",
+  "id": 26
+ },
+ {
+  "text": "You leave.",
+  "section": "SECTION ONE",
+  "id": 27
+ },
+ {
+  "text": "And in the car, you remember.",
+  "section": "SECTION ONE",
+  "id": 28
+ },
+ {
+  "text": "Here's what I want you to hear.",
+  "section": "SECTION ONE",
+  "id": 29
+ },
+ {
+  "text": "None of that is about how clever you are, or how much you care.",
+  "section": "SECTION ONE",
+  "id": 30
+ },
+ {
+  "text": "You know what to do.",
+  "section": "SECTION ONE",
+  "id": 31
+ },
+ {
+  "text": "Drink water.",
+  "section": "SECTION ONE",
+  "id": 32
+ },
+ {
+  "text": "Take the tablets.",
+  "section": "SECTION ONE",
+  "id": 33
+ },
+ {
+  "text": "Walk a little.",
+  "section": "SECTION ONE",
+  "id": 34
+ },
+ {
+  "text": "Check your blood pressure.",
+  "section": "SECTION ONE",
+  "id": 35
+ },
+ {
+  "text": "Everyone over fifty has heard it a hundred times.",
+  "section": "SECTION ONE",
+  "id": 36
+ },
+ {
+  "text": "The problem isn't knowledge.",
+  "section": "SECTION ONE",
+  "id": 37
+ },
+ {
+  "text": "It's the day.",
+  "section": "SECTION ONE",
+  "id": 38
+ },
+ {
+  "text": "Every day has a hundred small things in it, and the health things are quiet.",
+  "section": "SECTION ONE",
+  "id": 39
+ },
+ {
+  "text": "They don't ring like the phone does.",
+  "section": "SECTION ONE",
+  "id": 40
+ },
+ {
+  "text": "Nobody knocks on the door to remind you.",
+  "section": "SECTION ONE",
+  "id": 41
+ },
+ {
+  "text": "And so they slide, a little at a time, and nobody notices, including you.",
+  "section": "SECTION ONE",
+  "id": 42
+ },
+ {
+  "text": "And you're not alone in this.",
+  "section": "SECTION ONE",
+  "id": 43
+ },
+ {
+  "text": "The World Health Organization has called people not taking medicine for long-term conditions a massive, world-wide problem.",
+  "section": "SECTION ONE",
+  "id": 44
+ },
+ {
+  "text": "That's not a problem of a few forgetful people.",
+  "section": "SECTION ONE",
+  "id": 45
+ },
+ {
+  "text": "That's millions of sensible adults, all running into the same busy day.",
+  "section": "SECTION ONE",
+  "id": 46
+ },
+ {
+  "text": "So the fix isn't more information.",
+  "section": "SECTION ONE",
+  "id": 47
+ },
+ {
+  "text": "You don't need another leaflet.",
+  "section": "SECTION ONE",
+  "id": 48
+ },
+ {
+  "text": "The fix is three small things.",
+  "section": "SECTION ONE",
+  "id": 49
+ },
+ {
+  "text": "A daily habit that doesn't depend on memory.",
+  "section": "SECTION ONE",
+  "id": 50
+ },
+ {
+  "text": "A record you can trust.",
+  "section": "SECTION ONE",
+  "id": 51
+ },
+ {
+  "text": "And one page for the doctor.",
+  "section": "SECTION ONE",
+  "id": 52
+ },
+ {
+  "text": "That's what the next few minutes are about.",
+  "section": "SECTION ONE",
+  "id": 53
+ },
+ {
+  "text": "The first technique is called the kettle check-in.",
+  "section": "SECTION TWO",
+  "tag": "title",
+  "id": 54
+ },
+ {
+  "text": "You can do it with a pen and an index card.",
+  "section": "SECTION TWO",
+  "id": 55
+ },
+ {
+  "text": "Here's how.",
+  "section": "SECTION TWO",
+  "id": 56
+ },
+ {
+  "text": "Pick something you already do every single morning, without fail.",
+  "section": "SECTION TWO",
+  "id": 57
+ },
+ {
+  "text": "For most people it's putting the kettle on, or making breakfast.",
+  "section": "SECTION TWO",
+  "id": 58
+ },
+ {
+  "text": "That's your anchor.",
+  "section": "SECTION TWO",
+  "id": 59
+ },
+ {
+  "text": "Now put a card and a pen right next to it.",
+  "section": "SECTION TWO",
+  "id": 60
+ },
+ {
+  "text": "Not in a drawer.",
+  "section": "SECTION TWO",
+  "id": 61
+ },
+ {
+  "text": "Right next to the kettle.",
+  "section": "SECTION TWO",
+  "id": 62
+ },
+ {
+  "text": "Every morning, while the kettle boils, you ask yourself six questions.",
+  "section": "SECTION TWO",
+  "id": 63
+ },
+ {
+  "text": "How am I feeling today?",
+  "section": "SECTION TWO",
+  "id": 64
+ },
+ {
+  "text": "Did I take my tablets?",
+  "section": "SECTION TWO",
+  "id": 65
+ },
+ {
+  "text": "How much water so far?",
+  "section": "SECTION TWO",
+  "id": 66
+ },
+ {
+  "text": "Did I move yesterday?",
+  "section": "SECTION TWO",
+  "id": 67
+ },
+ {
+  "text": "How did I sleep?",
+  "section": "SECTION TWO",
+  "id": 68
+ },
+ {
+  "text": "And, did I talk to anyone yesterday?",
+  "section": "SECTION TWO",
+  "id": 69
+ },
+ {
+  "text": "That last one matters more than people think.",
+  "section": "SECTION TWO",
+  "id": 70
+ },
+ {
+  "text": "You write one line.",
+  "section": "SECTION TWO",
+  "id": 71
+ },
+ {
+  "text": "A word for your mood, a tick or a cross, a number.",
+  "section": "SECTION TWO",
+  "id": 72
+ },
+ {
+  "text": "Sixty seconds.",
+  "section": "SECTION TWO",
+  "id": 73
+ },
+ {
+  "text": "That's all.",
+  "section": "SECTION TWO",
+  "id": 74
+ },
+ {
+  "text": "Let me show you what one line looks like.",
+  "section": "SECTION TWO",
+  "id": 75
+ },
+ {
+  "text": "Monday.",
+  "section": "SECTION TWO",
+  "id": 76
+ },
+ {
+  "text": "Mood, okay.",
+  "section": "SECTION TWO",
+  "id": 77
+ },
+ {
+  "text": "Tablets, tick.",
+  "section": "SECTION TWO",
+  "id": 78
+ },
+ {
+  "text": "Water, one glass so far.",
+  "section": "SECTION TWO",
+  "id": 79
+ },
+ {
+  "text": "Moved yesterday, yes, walked to the shop.",
+  "section": "SECTION TWO",
+  "id": 80
+ },
+ {
+  "text": "Sleep, poor, up twice.",
+  "section": "SECTION TWO",
+  "id": 81
+ },
+ {
+  "text": "Talked to someone, yes, my daughter rang.",
+  "section": "SECTION TWO",
+  "id": 82
+ },
+ {
+  "text": "That's it.",
+  "section": "SECTION TWO",
+  "id": 83
+ },
+ {
+  "text": "You can read the whole morning in one glance.",
+  "section": "SECTION TWO",
+  "id": 84
+ },
+ {
+  "text": "Now here's the quiet magic.",
+  "section": "SECTION TWO",
+  "id": 85
+ },
+ {
+  "text": "After two weeks, you have fourteen lines.",
+  "section": "SECTION TWO",
+  "id": 86
+ },
+ {
+  "text": "And when you look down the card, things stand out that you'd never notice day to day.",
+  "section": "SECTION TWO",
+  "id": 87
+ },
+ {
+  "text": "Maybe the poor nights bunch together.",
+  "section": "SECTION TWO",
+  "id": 88
+ },
+ {
+  "text": "Maybe the low moods come on the days you didn't speak to anyone.",
+  "section": "SECTION TWO",
+  "id": 89
+ },
+ {
+  "text": "You don't have to work out why.",
+  "section": "SECTION TWO",
+  "id": 90
+ },
+ {
+  "text": "You just have something real to mention to your doctor, instead of, I've been fine, I think.",
+  "section": "SECTION TWO",
+  "id": 91
+ },
+ {
+  "text": "Why does this work?",
+  "section": "SECTION TWO",
+  "id": 92
+ },
+ {
+  "text": "Because you're not relying on memory.",
+  "section": "SECTION TWO",
+  "id": 93
+ },
+ {
+  "text": "The kettle reminds you.",
+  "section": "SECTION TWO",
+  "id": 94
+ },
+ {
+  "text": "A new habit that rides on an old habit is much easier to keep than one you have to remember on its own.",
+  "section": "SECTION TWO",
+  "id": 95
+ },
+ {
+  "text": "Where does it go wrong?",
+  "section": "SECTION TWO",
+  "id": 96
+ },
+ {
+  "text": "Two places.",
+  "section": "SECTION TWO",
+  "id": 97
+ },
+ {
+  "text": "People pick an anchor that doesn't happen every day, like the gym.",
+  "section": "SECTION TWO",
+  "id": 98
+ },
+ {
+  "text": "And people make the check-in too long.",
+  "section": "SECTION TWO",
+  "id": 99
+ },
+ {
+  "text": "If it takes ten minutes, it'll stop by Friday.",
+  "section": "SECTION TWO",
+  "id": 100
+ },
+ {
+  "text": "Keep it under a minute.",
+  "section": "SECTION TWO",
+  "id": 101
+ },
+ {
+  "text": "And if you miss a day, you haven't failed.",
+  "section": "SECTION TWO",
+  "id": 102
+ },
+ {
+  "text": "You just carry on the next morning.",
+  "section": "SECTION TWO",
+  "id": 103
+ },
+ {
+  "text": "The point isn't a perfect record.",
+  "section": "SECTION TWO",
+  "id": 104
+ },
+ {
+  "text": "The point is a record.",
+  "section": "SECTION TWO",
+  "id": 105
+ },
+ {
+  "text": "Technique two is for blood pressure, and I call it two and two.",
+  "section": "SECTION THREE",
+  "tag": "title",
+  "id": 106
+ },
+ {
+  "text": "Two readings, twice a day.",
+  "section": "SECTION THREE",
+  "id": 107
+ },
+ {
+  "text": "If you have a home monitor, here's how to get readings your doctor can actually use.",
+  "section": "SECTION THREE",
+  "id": 108
+ },
+ {
+  "text": "Sit down in a chair with your back supported and your feet flat on the floor.",
+  "section": "SECTION THREE",
+  "id": 109
+ },
+ {
+  "text": "Rest for five minutes first.",
+  "section": "SECTION THREE",
+  "id": 110
+ },
+ {
+  "text": "No coffee, no cigarette, no exercise in the half hour before.",
+  "section": "SECTION THREE",
+  "id": 111
+ },
+ {
+  "text": "Rest your arm on a table so the cuff is at the level of your heart.",
+  "section": "SECTION THREE",
+  "id": 112
+ },
+ {
+  "text": "Don't talk.",
+  "section": "SECTION THREE",
+  "id": 113
+ },
+ {
+  "text": "Then take two readings, about a minute apart, and write both down.",
+  "section": "SECTION THREE",
+  "id": 114
+ },
+ {
+  "text": "Do it in the morning and again in the evening.",
+  "section": "SECTION THREE",
+  "id": 115
+ },
+ {
+  "text": "That's two and two.",
+  "section": "SECTION THREE",
+  "id": 116
+ },
+ {
+  "text": "Write them the same way every time, so they're easy to read back.",
+  "section": "SECTION THREE",
+  "id": 117
+ },
+ {
+  "text": "The date, the time, then both readings.",
+  "section": "SECTION THREE",
+  "id": 118
+ },
+ {
+  "text": "Like this.",
+  "section": "SECTION THREE",
+  "id": 119
+ },
+ {
+  "text": "Tuesday, eight in the morning.",
+  "section": "SECTION THREE",
+  "id": 120
+ },
+ {
+  "text": "One hundred and thirty-eight over eighty-six.",
+  "section": "SECTION THREE",
+  "id": 121
+ },
+ {
+  "text": "Then one hundred and thirty-four over eighty-four.",
+  "section": "SECTION THREE",
+  "id": 122
+ },
+ {
+  "text": "Pulse, seventy-two.",
+  "section": "SECTION THREE",
+  "id": 123
+ },
+ {
+  "text": "One line.",
+  "section": "SECTION THREE",
+  "id": 124
+ },
+ {
+  "text": "Done.",
+  "section": "SECTION THREE",
+  "id": 125
+ },
+ {
+  "text": "Why bother with all that?",
+  "section": "SECTION THREE",
+  "id": 126
+ },
+ {
+  "text": "Because one reading on its own tells you very little.",
+  "section": "SECTION THREE",
+  "id": 127
+ },
+ {
+  "text": "Blood pressure moves around all day.",
+  "section": "SECTION THREE",
+  "id": 128
+ },
+ {
+  "text": "It goes up when you've rushed, when you're cross, when you've just had a coffee.",
+  "section": "SECTION THREE",
+  "id": 129
+ },
+ {
+  "text": "But a week of morning and evening readings gives a pattern, and a pattern is what helps your doctor decide.",
+  "section": "SECTION THREE",
+  "id": 130
+ },
+ {
+  "text": "Now, what do the numbers mean?",
+  "section": "SECTION THREE",
+  "id": 131
+ },
+ {
+  "text": "On the American Heart Association chart, under 120 over 80 is normal.",
+  "section": "SECTION THREE",
+  "id": 132
+ },
+ {
+  "text": "In the UK, the NHS says a home reading of 135 over 85 or more is high.",
+  "section": "SECTION THREE",
+  "id": 133
+ },
+ {
+  "text": "Your own doctor may give you a different target, and if they do, use theirs.",
+  "section": "SECTION THREE",
+  "id": 134
+ },
+ {
+  "text": "One more tip.",
+  "section": "SECTION THREE",
+  "id": 135
+ },
+ {
+  "text": "The next time you go to an appointment, take your monitor with you, and ask if they can check it against theirs.",
+  "section": "SECTION THREE",
+  "id": 136
+ },
+ {
+  "text": "It's a small thing, and it means you can trust every number you write down afterwards.",
+  "section": "SECTION THREE",
+  "id": 137
+ },
+ {
+  "text": "And one very important rule.",
+  "section": "SECTION THREE",
+  "id": 138
+ },
+ {
+  "text": "If a reading is above 180 over 120, sit quietly, wait a few minutes and measure again.",
+  "section": "SECTION THREE",
+  "id": 139
+ },
+ {
+  "text": "If it's still that high, contact your doctor right away.",
+  "section": "SECTION THREE",
+  "id": 140
+ },
+ {
+  "text": "And if you also have chest pain, shortness of breath, weakness, numbness, trouble speaking or a change in your vision, call 911 in America or 999 in the UK.",
+  "section": "SECTION THREE",
+  "id": 141
+ },
+ {
+  "text": "Don't wait.",
+  "section": "SECTION THREE",
+  "id": 142
+ },
+ {
+  "text": "Technique three is for medicines, and the order matters.",
+  "section": "SECTION FOUR",
+  "tag": "title",
+  "id": 143
+ },
+ {
+  "text": "List, tick, count.",
+  "section": "SECTION FOUR",
+  "id": 144
+ },
+ {
+  "text": "Step one, list.",
+  "section": "SECTION FOUR",
+  "id": 145
+ },
+ {
+  "text": "Sit down once with all your boxes and write one line for each medicine.",
+  "section": "SECTION FOUR",
+  "id": 146
+ },
+ {
+  "text": "The name exactly as it's printed, the dose, and when you take it: morning, midday, evening or bedtime.",
+  "section": "SECTION FOUR",
+  "id": 147
+ },
+ {
+  "text": "If you're not sure whether something goes with food, write a question mark and ask your pharmacist.",
+  "section": "SECTION FOUR",
+  "id": 148
+ },
+ {
+  "text": "Step two, tick.",
+  "section": "SECTION FOUR",
+  "id": 149
+ },
+ {
+  "text": "Draw a simple chart: medicines down the side, days of the week across the top.",
+  "section": "SECTION FOUR",
+  "id": 150
+ },
+ {
+  "text": "Stick it on the fridge or right next to the pill box.",
+  "section": "SECTION FOUR",
+  "id": 151
+ },
+ {
+  "text": "Every time you take a dose, you tick the box straight away.",
+  "section": "SECTION FOUR",
+  "id": 152
+ },
+ {
+  "text": "Not later.",
+  "section": "SECTION FOUR",
+  "id": 153
+ },
+ {
+  "text": "Straight away.",
+  "section": "SECTION FOUR",
+  "id": 154
+ },
+ {
+  "text": "That chart is what answers, did I take it, at half past ten in the morning.",
+  "section": "SECTION FOUR",
+  "id": 155
+ },
+ {
+  "text": "You don't have to remember.",
+  "section": "SECTION FOUR",
+  "id": 156
+ },
+ {
+  "text": "You just look.",
+  "section": "SECTION FOUR",
+  "id": 157
+ },
+ {
+  "text": "Step three, count.",
+  "section": "SECTION FOUR",
+  "id": 158
+ },
+ {
+  "text": "Once a week, on a Sunday, count the tablets you have left in each box.",
+  "section": "SECTION FOUR",
+  "id": 159
+ },
+ {
+  "text": "Divide by how many you take a day.",
+  "section": "SECTION FOUR",
+  "id": 160
+ },
+ {
+  "text": "That's how many days you have left.",
+  "section": "SECTION FOUR",
+  "id": 161
+ },
+ {
+  "text": "If it's less than ten days, order the refill that day.",
+  "section": "SECTION FOUR",
+  "id": 162
+ },
+ {
+  "text": "Let me walk you through one.",
+  "section": "SECTION FOUR",
+  "id": 163
+ },
+ {
+  "text": "Say it's Sunday, and you've got twenty-four tablets left in a box, and you take two a day.",
+  "section": "SECTION FOUR",
+  "id": 164
+ },
+ {
+  "text": "Twenty-four divided by two is twelve.",
+  "section": "SECTION FOUR",
+  "id": 165
+ },
+ {
+  "text": "Twelve days.",
+  "section": "SECTION FOUR",
+  "id": 166
+ },
+ {
+  "text": "That's more than ten, so you're fine this week.",
+  "section": "SECTION FOUR",
+  "id": 167
+ },
+ {
+  "text": "Next Sunday you count again.",
+  "section": "SECTION FOUR",
+  "id": 168
+ },
+ {
+  "text": "Ten tablets left.",
+  "section": "SECTION FOUR",
+  "id": 169
+ },
+ {
+  "text": "Ten divided by two is five days.",
+  "section": "SECTION FOUR",
+  "id": 170
+ },
+ {
+  "text": "That's less than ten, so you order that morning.",
+  "section": "SECTION FOUR",
+  "id": 171
+ },
+ {
+  "text": "No more running out on a Saturday.",
+  "section": "SECTION FOUR",
+  "id": 172
+ },
+ {
+  "text": "Why this order?",
+  "section": "SECTION FOUR",
+  "id": 173
+ },
+ {
+  "text": "Because you can't tick what isn't listed, and the count only works if the ticks are honest.",
+  "section": "SECTION FOUR",
+  "id": 174
+ },
+ {
+  "text": "Most people jump straight to buying a fancy pill box and skip the list.",
+  "section": "SECTION FOUR",
+  "id": 175
+ },
+ {
+  "text": "The list is the foundation.",
+  "section": "SECTION FOUR",
+  "id": 176
+ },
+ {
+  "text": "Where does it go wrong?",
+  "section": "SECTION FOUR",
+  "id": 177
+ },
+ {
+  "text": "Ticking from memory at the end of the day.",
+  "section": "SECTION FOUR",
+  "id": 178
+ },
+ {
+  "text": "And never, ever change a dose or skip a medicine because of a chart.",
+  "section": "SECTION FOUR",
+  "id": 179
+ },
+ {
+  "text": "If something doesn't feel right, that's a question for your doctor or pharmacist.",
+  "section": "SECTION FOUR",
+  "id": 180
+ },
+ {
+  "text": "I promised you something at the start.",
+  "section": "SECTION FIVE",
+  "tag": "title",
+  "id": 181
+ },
+ {
+  "text": "Here it is.",
+  "section": "SECTION FIVE",
+  "id": 182
+ },
+ {
+  "text": "The three-line card.",
+  "section": "SECTION FIVE",
+  "id": 183
+ },
+ {
+  "text": "Before every appointment, take a small card and write three lines.",
+  "section": "SECTION FIVE",
+  "id": 184
+ },
+ {
+  "text": "Line one.",
+  "section": "SECTION FIVE",
+  "id": 185
+ },
+ {
+  "text": "The one thing I most need help with today.",
+  "section": "SECTION FIVE",
+  "id": 186
+ },
+ {
+  "text": "Line two.",
+  "section": "SECTION FIVE",
+  "id": 187
+ },
+ {
+  "text": "What has changed since last time, with numbers if you have them.",
+  "section": "SECTION FIVE",
+  "id": 188
+ },
+ {
+  "text": "For example, my blood pressure averaged 142 over 88 this week, and I've been dizzy in the mornings.",
+  "section": "SECTION FIVE",
+  "id": 189
+ },
+ {
+  "text": "Line three.",
+  "section": "SECTION FIVE",
+  "id": 190
+ },
+ {
+  "text": "My one question about my medicines.",
+  "section": "SECTION FIVE",
+  "id": 191
+ },
+ {
+  "text": "Here's what a finished card might look like.",
+  "section": "SECTION FIVE",
+  "id": 192
+ },
+ {
+  "text": "One: the dizziness in the mornings.",
+  "section": "SECTION FIVE",
+  "id": 193
+ },
+ {
+  "text": "Two: blood pressure averaged 142 over 88 this week, and I was dizzy three mornings out of seven, usually when I stood up quickly.",
+  "section": "SECTION FIVE",
+  "id": 194
+ },
+ {
+  "text": "Three: could one of my tablets be making me dizzy?",
+  "section": "SECTION FIVE",
+  "id": 195
+ },
+ {
+  "text": "That's it.",
+  "section": "SECTION FIVE",
+  "id": 196
+ },
+ {
+  "text": "Three lines, and the doctor knows exactly where to start.",
+  "section": "SECTION FIVE",
+  "id": 197
+ },
+ {
+  "text": "Now here's the move that makes it work.",
+  "section": "SECTION FIVE",
+  "id": 198
+ },
+ {
+  "text": "You don't keep that card in your pocket until the end.",
+  "section": "SECTION FIVE",
+  "id": 199
+ },
+ {
+  "text": "You hand it over, or you read it out, in the very first minute.",
+  "section": "SECTION FIVE",
+  "id": 200
+ },
+ {
+  "text": "Before the doctor starts typing.",
+  "section": "SECTION FIVE",
+  "id": 201
+ },
+ {
+  "text": "Why the first minute?",
+  "section": "SECTION FIVE",
+  "id": 202
+ },
+ {
+  "text": "In one study of a hundred and twelve recorded appointments, clinicians asked patients what they wanted to talk about in only about a third of visits.",
+  "section": "SECTION FIVE",
+  "id": 203
+ },
+ {
+  "text": "And when they did ask, the patient was usually interrupted after around eleven seconds.",
+  "section": "SECTION FIVE",
+  "id": 204
+ },
+ {
+  "text": "Nobody's being rude.",
+  "section": "SECTION FIVE",
+  "id": 205
+ },
+ {
+  "text": "Ten minutes is just very short.",
+  "section": "SECTION FIVE",
+  "id": 206
+ },
+ {
+  "text": "When your three lines come first, the appointment starts with your priorities instead of ending with them.",
+  "section": "SECTION FIVE",
+  "id": 207
+ },
+ {
+  "text": "And the drive home is a lot quieter, because you're not remembering the thing you forgot to say.",
+  "section": "SECTION FIVE",
+  "id": 208
+ },
+ {
+  "text": "So now you have the whole method.",
+  "section": "SECTION SIX",
+  "tag": "title",
+  "id": 209
+ },
+ {
+  "text": "The kettle check-in.",
+  "section": "SECTION SIX",
+  "id": 210
+ },
+ {
+  "text": "Two and two.",
+  "section": "SECTION SIX",
+  "id": 211
+ },
+ {
+  "text": "List, tick, count.",
+  "section": "SECTION SIX",
+  "id": 212
+ },
+ {
+  "text": "And the three-line card.",
+  "section": "SECTION SIX",
+  "id": 213
+ },
+ {
+  "text": "You can do every bit of it with paper and a pen, starting tomorrow, and I really hope you will.",
+  "section": "SECTION SIX",
+  "id": 214
+ },
+ {
+  "text": "But I'd be doing you a disservice if I stopped there.",
+  "section": "SECTION SIX",
+  "id": 215
+ },
+ {
+  "text": "Because when you do this on paper, there's a very predictable point where it starts to slip.",
+  "section": "SECTION SIX",
+  "id": 216
+ },
+ {
+  "text": "It's usually around week three.",
+  "section": "SECTION SIX",
+  "id": 217
+ },
+ {
+  "text": "And it's never the easy part.",
+  "section": "SECTION SIX",
+  "id": 218
+ },
+ {
+  "text": "It's four jobs that paper simply can't do for you.",
+  "section": "SECTION SIX",
+  "id": 219
+ },
+ {
+  "text": "Job one, the sums.",
+  "section": "SECTION SIX",
+  "id": 220
+ },
+ {
+  "text": "Every Sunday, somebody has to count every box, divide by the daily dose, and work out the refill date.",
+  "section": "SECTION SIX",
+  "id": 221
+ },
+ {
+  "text": "With five medicines, that's five little sums, every single week.",
+  "section": "SECTION SIX",
+  "id": 222
+ },
+ {
+  "text": "Miss one Sunday, and you're back to running out on a Saturday.",
+  "section": "SECTION SIX",
+  "id": 223
+ },
+ {
+  "text": "Job two, the averages.",
+  "section": "SECTION SIX",
+  "id": 224
+ },
+ {
+  "text": "Your doctor wants to know what your blood pressure has been doing over a week or two.",
+  "section": "SECTION SIX",
+  "id": 225
+ },
+ {
+  "text": "That's twenty-eight numbers on a card.",
+  "section": "SECTION SIX",
+  "id": 226
+ },
+ {
+  "text": "Adding them up and dividing, on the back of an envelope, is exactly the kind of job that gets put off.",
+  "section": "SECTION SIX",
+  "id": 227
+ },
+ {
+  "text": "So the readings sit there, and nobody ever looks at them.",
+  "section": "SECTION SIX",
+  "id": 228
+ },
+ {
+  "text": "Job three, the rewriting.",
+  "section": "SECTION SIX",
+  "id": 229
+ },
+ {
+  "text": "To make your three-line card, you have to go back through two weeks of check-ins, find the readings, find the medicine notes, and boil it all down.",
+  "section": "SECTION SIX",
+  "id": 230
+ },
+ {
+  "text": "It takes half an hour, and it's usually the night before the appointment, when you're tired.",
+  "section": "SECTION SIX",
+  "id": 231
+ },
+ {
+  "text": "And job four, the one nobody talks about.",
+  "section": "SECTION SIX",
+  "id": 232
+ },
+ {
+  "text": "Nobody asks.",
+  "section": "SECTION SIX",
+  "id": 233
+ },
+ {
+  "text": "The card by the kettle works beautifully, right up until the week you're staying at your sister's, or you're poorly, or the card gets wet and goes in the bin.",
+  "section": "SECTION SIX",
+  "id": 234
+ },
+ {
+  "text": "There's no one to say, good morning, how are you today?",
+  "section": "SECTION SIX",
+  "id": 235
+ },
+ {
+  "text": "And once a habit breaks for a few days, it's very hard to restart on your own.",
+  "section": "SECTION SIX",
+  "id": 236
+ },
+ {
+  "text": "None of that is your fault.",
+  "section": "SECTION SIX",
+  "id": 237
+ },
+ {
+  "text": "Those are just the jobs paper can't do.",
+  "section": "SECTION SIX",
+  "id": 238
+ },
+ {
+  "text": "So I built something that does them.",
+  "section": "SECTION SIX",
+  "id": 239
+ },
+ {
+  "text": "It's called Best Friend Health Buddy.",
+  "section": "SECTION SEVEN",
+  "tag": "title",
+  "id": 240
+ },
+ {
+  "text": "Buddy is a friendly little animated character on your screen, with a heart on its tummy.",
+  "section": "SECTION SEVEN",
+  "id": 241
+ },
+ {
+  "text": "Every morning it asks you the kettle questions, one at a time, with big buttons.",
+  "section": "SECTION SEVEN",
+  "id": 242
+ },
+ {
+  "text": "How are you feeling?",
+  "section": "SECTION SEVEN",
+  "id": 243
+ },
+ {
+  "text": "Did you take your tablets?",
+  "section": "SECTION SEVEN",
+  "id": 244
+ },
+ {
+  "text": "It keeps your streak, it cheers you on, and if you miss a few days, it simply welcomes you back.",
+  "section": "SECTION SEVEN",
+  "id": 245
+ },
+ {
+  "text": "No telling off.",
+  "section": "SECTION SEVEN",
+  "id": 246
+ },
+ {
+  "text": "It even puts a daily reminder in your own calendar, with one tap.",
+  "section": "SECTION SEVEN",
+  "id": 247
+ },
+ {
+  "text": "That's job four, done.",
+  "section": "SECTION SEVEN",
+  "id": 248
+ },
+ {
+  "text": "Now the other three.",
+  "section": "SECTION SEVEN",
+  "id": 249
+ },
+ {
+  "text": "The blood pressure log does two and two for you.",
+  "section": "SECTION SEVEN",
+  "id": 250
+ },
+ {
+  "text": "You type in your readings, and it shows where each one sits on the American Heart Association chart, or the NHS chart if you're in the UK.",
+  "section": "SECTION SEVEN",
+  "id": 251
+ },
+ {
+  "text": "It works out your weekly averages by itself, draws a simple chart, and prints a tidy report for your doctor.",
+  "section": "SECTION SEVEN",
+  "id": 252
+ },
+ {
+  "text": "No sums.",
+  "section": "SECTION SEVEN",
+  "id": 253
+ },
+ {
+  "text": "That's job two.",
+  "section": "SECTION SEVEN",
+  "id": 254
+ },
+ {
+  "text": "The medicine schedule does list, tick, count.",
+  "section": "SECTION SEVEN",
+  "id": 255
+ },
+ {
+  "text": "You list your medicines once, tick each dose with a tap, and it works out the date you'll run out, and tells you when it's time to order.",
+  "section": "SECTION SEVEN",
+  "id": 256
+ },
+ {
+  "text": "That's job one.",
+  "section": "SECTION SEVEN",
+  "id": 257
+ },
+ {
+  "text": "And the doctor visit sheet builds your three-line card for you.",
+  "section": "SECTION SEVEN",
+  "id": 258
+ },
+ {
+  "text": "It pulls in your recent readings, your medicines and the notes you flagged, and puts your priorities first, on one clean page you can print and hand over in the first minute.",
+  "section": "SECTION SEVEN",
+  "id": 259
+ },
+ {
+  "text": "That's job three.",
+  "section": "SECTION SEVEN",
+  "id": 260
+ },
+ {
+  "text": "Then there are four more tools, because once you've got the habit, these are the things people ask for next.",
+  "section": "SECTION SEVEN",
+  "id": 261
+ },
+ {
+  "text": "A gentle daily health journal.",
+  "section": "SECTION SEVEN",
+  "id": 262
+ },
+ {
+  "text": "A fridge emergency sheet, so paramedics and family can see your medicines and allergies at a glance.",
+  "section": "SECTION SEVEN",
+  "id": 263
+ },
+ {
+  "text": "A room-by-room home safety and fall-risk checklist.",
+  "section": "SECTION SEVEN",
+  "id": 264
+ },
+ {
+  "text": "And a simple waist and height check.",
+  "section": "SECTION SEVEN",
+  "id": 265
+ },
+ {
+  "text": "Every tool has a large-print paper version you can print, too.",
+  "section": "SECTION SEVEN",
+  "id": 266
+ },
+ {
+  "text": "Big text.",
+  "section": "SECTION SEVEN",
+  "id": 267
+ },
+ {
+  "text": "No app to download.",
+  "section": "SECTION SEVEN",
+  "id": 268
+ },
+ {
+  "text": "No account, no password.",
+  "section": "SECTION SEVEN",
+  "id": 269
+ },
+ {
+  "text": "And your information stays on your own device.",
+  "section": "SECTION SEVEN",
+  "id": 270
+ },
+ {
+  "text": "It doesn't get sent anywhere.",
+  "section": "SECTION SEVEN",
+  "id": 271
+ },
+ {
+  "text": "Now I need to be clear about one thing.",
+  "section": "SECTION SEVEN",
+  "id": 272
+ },
+ {
+  "text": "Buddy is a tracker and a reminder.",
+  "section": "SECTION SEVEN",
+  "id": 273
+ },
+ {
+  "text": "It is not medical advice, it is not a medical device, and it does not monitor your health.",
+  "section": "SECTION SEVEN",
+  "id": 274
+ },
+ {
+  "text": "Your doctor always has the final word.",
+  "section": "SECTION SEVEN",
+  "id": 275
+ },
+ {
+  "text": "So what does it cost?",
+  "section": "SECTION SEVEN",
+  "id": 276
+ },
+ {
+  "text": "Best Friend Health Buddy is forty-seven dollars.",
+  "section": "SECTION SEVEN",
+  "id": 277
+ },
+ {
+  "text": "One payment.",
+  "section": "SECTION SEVEN",
+  "id": 278
+ },
+ {
+  "text": "Not a subscription, nothing to renew, and no monthly fee, ever.",
+  "section": "SECTION SEVEN",
+  "id": 279
+ },
+ {
+  "text": "To put that in perspective, a smart pill dispenser can cost two or three hundred dollars, or forty to sixty-five dollars every single month, and all it does is the pills.",
+  "section": "SECTION SEVEN",
+  "id": 280
+ },
+ {
+  "text": "This does the pills, the blood pressure, the daily check-in and the doctor's page, for one payment.",
+  "section": "SECTION SEVEN",
+  "id": 281
+ },
+ {
+  "text": "And you're covered by a thirty-day money-back guarantee.",
+  "section": "SECTION SEVEN",
+  "id": 282
+ },
+ {
+  "text": "Use it for a full month.",
+  "section": "SECTION SEVEN",
+  "id": 283
+ },
+ {
+  "text": "Do the check-ins, log your readings, take your visit sheet to an appointment.",
+  "section": "SECTION SEVEN",
+  "id": 284
+ },
+ {
+  "text": "If it isn't right for you, for any reason at all, just reply to your receipt email within thirty days, and you'll get your money back.",
+  "section": "SECTION SEVEN",
+  "id": 285
+ },
+ {
+  "text": "No forms.",
+  "section": "SECTION SEVEN",
+  "id": 286
+ },
+ {
+  "text": "No hard feelings.",
+  "section": "SECTION SEVEN",
+  "id": 287
+ },
+ {
+  "text": "You can even keep the paper versions.",
+  "section": "SECTION SEVEN",
+  "id": 288
+ },
+ {
+  "text": "And if you're watching this for your mum or your dad, this is for you too.",
+  "section": "SECTION SEVEN",
+  "id": 289
+ },
+ {
+  "text": "If you're a son or daughter who worries from a distance, Buddy was made with you in mind too.",
+  "section": "SECTION SEVEN",
+  "id": 290
+ },
+ {
+  "text": "It makes a thoughtful present.",
+  "section": "SECTION SEVEN",
+  "id": 291
+ },
+ {
+  "text": "Sit down together over a cup of tea, set it up in about ten minutes, and from then on, there's a friendly face asking how they are, every morning.",
+  "section": "SECTION SEVEN",
+  "id": 292
+ },
+ {
+  "text": "And the next time you ask, have you been taking your tablets, there's an honest answer.",
+  "section": "SECTION SEVEN",
+  "id": 293
+ },
+ {
+  "text": "To get started, click the button just below this video.",
+  "section": "SECTION SEVEN",
+  "id": 294
+ },
+ {
+  "text": "You'll see everything that's included, and you'll get your access straight after you pay.",
+  "section": "SECTION SEVEN",
+  "id": 295
+ },
+ {
+  "text": "And whether you get it or not, here's my one request.",
+  "section": "SECTION SEVEN",
+  "id": 296
+ },
+ {
+  "text": "Tomorrow morning, put a card and a pen next to the kettle.",
+  "section": "SECTION SEVEN",
+  "id": 297
+ },
+ {
+  "text": "Six questions.",
+  "section": "SECTION SEVEN",
+  "id": 298
+ },
+ {
+  "text": "Sixty seconds.",
+  "section": "SECTION SEVEN",
+  "id": 299
+ },
+ {
+  "text": "That's where it starts.",
+  "section": "SECTION SEVEN",
+  "id": 300
+ },
+ {
+  "text": "Thank you for watching.",
+  "section": "SECTION SEVEN",
+  "id": 301
+ },
+ {
+  "text": "Look after yourself.",
+  "section": "SECTION SEVEN",
+  "id": 302
+ }
+]

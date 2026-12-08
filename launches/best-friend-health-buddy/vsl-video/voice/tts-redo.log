@@ -1,0 +1,30 @@
+303 lines -> 17 chunks, ~20.3 min audio, estimate Rs 0.0 (cap Rs 0.0)
+free key 1 hit its daily cap on gemini-3.8-flash-tts -> switching to free key 2
+chunk00:  66.2s  (Rs 0.0 so far)
+chunk11:  68.2s  (Rs 0.0 so far)
+chunk15:  63.6s  (Rs 0.0 so far)
+chunk00: CER 0.01
+chunk11: CER 0.18
+chunk15: CER 0.07
+  2026-12-08 16:57  gemini-3.8-flash-tts Sulafat (free tier): 17 chunks $0.000  (Rs 0.0)
+  2026-12-08 17:04  gemini-3.8-flash-tts Sulafat (free tier): 17 chunks $0.000  (Rs 0.0)
+TOTAL $0.000 (Rs 0.0)  — cap for this video: see SKILL.md budget ladder
+chunk00:  66.2s  aligned 199/204
+chunk01:  79.4s  aligned 196/197
+chunk02:  37.0s  aligned 100/102
+chunk03:  67.4s  aligned 191/194
+chunk04:  51.3s  aligned 164/164
+chunk05:  62.0s  aligned 186/191
+chunk06:  61.6s  aligned 174/174
+chunk07:  71.3s  aligned 203/208
+chunk08:  40.9s  aligned 117/122
+chunk09:  67.2s  aligned 177/177
+chunk10:  28.1s  aligned 78/84
+chunk11:  68.2s  aligned 196/197
+chunk12:  39.4s  aligned 132/132
+chunk13:  64.7s  aligned 201/201
+chunk14:  70.0s  aligned 188/191
+chunk15:  63.6s  aligned 189/198
+chunk16:  23.5s  aligned 61/62
+TIMING_DONE 16.2 min, words aligned 2752/2798
+GEMINI_TTS_DONE voice=Sulafat chunks=17 free tier Rs 0.0 ($0.000)

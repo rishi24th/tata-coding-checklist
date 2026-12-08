@@ -1,0 +1,326 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Blood Pressure & Pulse Log</title><style>
+@font-face { font-family: 'Atkinson'; src: url('file:///Users/rishi24th/Documents/Vibe%20code/launches/best-friend-health-buddy/products/fonts/atkinson-next-400.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Atkinson'; src: url('file:///Users/rishi24th/Documents/Vibe%20code/launches/best-friend-health-buddy/products/fonts/atkinson-next-700.woff2') format('woff2'); font-weight: 700; }
+@font-face { font-family: 'Atkinson'; src: url('file:///Users/rishi24th/Documents/Vibe%20code/launches/best-friend-health-buddy/products/fonts/atkinson-next-400-italic.woff2') format('woff2'); font-weight: 400; font-style: italic; }
+@font-face { font-family: 'Fredoka'; src: url('file:///Users/rishi24th/Documents/Vibe%20code/launches/best-friend-health-buddy/products/fonts/fredoka-var.woff2') format('woff2'); font-weight: 300 700; }
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html, body { margin: 0; padding: 0; }
+body { font-family: 'Atkinson', sans-serif; color: #1B2B29; font-size: 13.5pt; line-height: 1.4; }
+.page { width: 8.5in; height: 11in; position: relative; overflow: hidden; break-after: page; background: #FFFDF8; padding: 0.45in 0.55in 0.4in; display: flex; flex-direction: column; }
+.page:last-child { break-after: auto; }
+.inner { flex: 1; display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+.top { display: flex; align-items: center; justify-content: space-between; border-bottom: 2.5px solid #0E4F4B; padding-bottom: 7px; margin-bottom: 14px; }
+.brand { display: flex; align-items: center; gap: 8px; font-family: 'Fredoka'; font-weight: 600; font-size: 13pt; color: #0E4F4B; }
+.brand .b { width: 34px; }
+.doc { font-size: 11pt; font-weight: 700; color: #A93A22; }
+.foot { display: flex; justify-content: space-between; gap: 16px; font-size: 9.5pt; color: #3D4F4C; border-top: 1px solid #E8DCCB; padding-top: 6px; margin-top: 8px; }
+h1 { font-family: 'Fredoka'; font-weight: 600; font-size: 34pt; line-height: 1.05; margin: 0; color: #1B2B29; }
+h2 { font-family: 'Fredoka'; font-weight: 600; font-size: 22pt; line-height: 1.1; margin: 0 0 8px; color: #1B2B29; }
+h3 { font-family: 'Fredoka'; font-weight: 600; font-size: 15pt; margin: 10px 0 5px; color: #0E4F4B; }
+p { margin: 0 0 8px; }
+.hi { color: #A93A22; }
+.lead { font-size: 15pt; color: #3D4F4C; }
+.small { font-size: 10.5pt; color: #3D4F4C; }
+.box { border: 2px solid #1B2B29; border-radius: 10px; }
+.note { background: #F3E8D8; border-radius: 14px; padding: 10px 14px; }
+.alert { background: #FDE2E0; border: 2px solid #E59A93; border-radius: 14px; padding: 10px 14px; }
+.ok { background: #E0F2EE; border: 2px solid #A9D8CE; border-radius: 14px; padding: 10px 14px; }
+table { width: 100%; border-collapse: collapse; }
+th { background: #0E4F4B; color: #fff; font-weight: 700; text-align: left; font-size: 11pt; padding: 6px 7px; border: 1.5px solid #0E4F4B; }
+td { border: 1.5px solid #6F7F7B; padding: 6px 7px; vertical-align: top; font-size: 12pt; }
+.line { border-bottom: 1.5px solid #6F7F7B; height: 30px; }
+.lines .line { height: 30px; }
+.num { width: 34px; height: 34px; border-radius: 999px; background: #0E4F4B; color: #fff; font-family: 'Fredoka'; font-weight: 600; font-size: 15pt; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.row { display: flex; gap: 12px; align-items: flex-start; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tick { display: inline-block; width: 22px; height: 22px; border: 2px solid #1B2B29; border-radius: 5px; vertical-align: middle; }
+.faces { display: flex; gap: 8px; }
+.faces span { width: 30px; display: inline-block; }
+.chip { display: inline-block; background: #E0F2EE; color: #0E4F4B; font-weight: 700; font-size: 10.5pt; border-radius: 999px; padding: 2px 10px; }
+.cover { background: #FAF3E8; }
+.cover .inner { justify-content: space-between; }
+.fill { flex: 1; }
+</style></head><body><section class="page cover"><div class="inner"><div><div class="brand" style="font-size:15pt"><span class="b" style="width:44px"><svg class="bfb bfb-stand bfb-mood-good" aria-hidden="true" focusable="false" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="100" cy="192" rx="52" ry="6" fill="#15302D" opacity=".08"/>
+    <g class="bfb-body">
+      <ellipse cx="78" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="122" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="34" cy="122" rx="11" ry="21" transform="rotate(22 34 122)" fill="#3AA597"/>
+    <ellipse cx="166" cy="122" rx="11" ry="21" transform="rotate(-22 166 122)" fill="#3AA597"/>
+      <path d="M98 31 C 92 18 104 10 112 15 C 119 20 113 30 105 26" fill="none" stroke="#2B8A7E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M100 30 C 146 30 170 64 170 108 C 170 150 142 174 100 174 C 58 174 30 150 30 108 C 30 64 54 30 100 30 Z" fill="#3AA597"/>
+      <path d="M150 70 C 166 92 168 128 152 150 C 140 166 122 172 104 173 C 130 166 150 146 154 116 C 156 98 154 84 150 70 Z" fill="#2B8A7E" opacity=".55"/>
+      <ellipse cx="100" cy="140" rx="42" ry="28" fill="#FFF3E2"/>
+      <g transform="translate(100 145) scale(0.9)"><g class="bfb-heart">
+    <path d="M0 9 C -3 4 -16 -1 -16 -11 C -16 -18 -10 -22 -5 -22 C -2 -22 0 -20 0 -17 C 0 -20 2 -22 5 -22 C 10 -22 16 -18 16 -11 C 16 -1 3 4 0 9 Z" fill="#EC6A4F"/>
+    <path d="M-10 -14 C -10 -17 -8 -18 -6 -18" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity=".85"/></g></g>
+      <g transform="translate(0 -7)"><g class="bfb-eyes">
+    <ellipse cx="80" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <ellipse cx="120" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <circle cx="83.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="123.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="77.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="117.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/></g><ellipse cx="64" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><ellipse cx="136" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><path d="M87 105 Q100 119 113 105" fill="none" stroke="#15302D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </g>
+  </svg></span>Best Friend Health Buddy</div>
+    <h1 style="font-size:44pt;margin-top:46px"><span class="hi">Blood</span> Pressure & Pulse Log</h1>
+    <p class="lead" style="margin-top:16px;max-width:6in">Four weeks of morning and evening readings, what the numbers mean, and a summary page to hand your doctor.</p></div>
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px">
+      <div style="flex:1"><div style="display:grid;gap:14px;max-width:4.2in">
+  <div><div class="small" style="font-weight:700">This belongs to</div><div class="line"></div></div>
+  <div><div class="small" style="font-weight:700">Started on</div><div class="line"></div></div></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:4.2in;margin-top:14px"><div><div class="small" style="font-weight:700">My target from my doctor</div><div class="line"></div></div><div><div class="small" style="font-weight:700">Arm I use</div><div class="line"></div></div></div></div>
+      <div style="width:2.6in"><svg class="bfb bfb-wave bfb-mood-good" aria-hidden="true" focusable="false" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="100" cy="192" rx="52" ry="6" fill="#15302D" opacity=".08"/>
+    <g class="bfb-body">
+      <ellipse cx="78" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="122" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="34" cy="122" rx="11" ry="21" transform="rotate(22 34 122)" fill="#3AA597"/>
+      <g class="bfb-wave"><ellipse cx="172" cy="78" rx="11" ry="23" transform="rotate(28 172 78)" fill="#3AA597"/>
+      <circle cx="180" cy="60" r="11" fill="#3AA597"/></g>
+      <path d="M98 31 C 92 18 104 10 112 15 C 119 20 113 30 105 26" fill="none" stroke="#2B8A7E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M100 30 C 146 30 170 64 170 108 C 170 150 142 174 100 174 C 58 174 30 150 30 108 C 30 64 54 30 100 30 Z" fill="#3AA597"/>
+      <path d="M150 70 C 166 92 168 128 152 150 C 140 166 122 172 104 173 C 130 166 150 146 154 116 C 156 98 154 84 150 70 Z" fill="#2B8A7E" opacity=".55"/>
+      <ellipse cx="100" cy="140" rx="42" ry="28" fill="#FFF3E2"/>
+      <g transform="translate(100 145) scale(0.9)"><g class="bfb-heart">
+    <path d="M0 9 C -3 4 -16 -1 -16 -11 C -16 -18 -10 -22 -5 -22 C -2 -22 0 -20 0 -17 C 0 -20 2 -22 5 -22 C 10 -22 16 -18 16 -11 C 16 -1 3 4 0 9 Z" fill="#EC6A4F"/>
+    <path d="M-10 -14 C -10 -17 -8 -18 -6 -18" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity=".85"/></g></g>
+      <g transform="translate(0 -7)"><g class="bfb-eyes">
+    <ellipse cx="80" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <ellipse cx="120" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <circle cx="83.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="123.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="77.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="117.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/></g><ellipse cx="64" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><ellipse cx="136" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><path d="M87 105 Q100 119 113 105" fill="none" stroke="#15302D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </g>
+  </svg></div>
+    </div></div>
+<div class="foot"><span>Not medical advice. A personal record to share with your doctor. In an emergency call 911 (US), 999 (UK) or your local emergency number.</span><span style="white-space:nowrap">Page 1 of 8</span></div></section>
+<section class="page "><div class="top"><div class="brand"><span class="b"><svg class="bfb bfb-stand bfb-mood-good" aria-hidden="true" focusable="false" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="100" cy="192" rx="52" ry="6" fill="#15302D" opacity=".08"/>
+    <g class="bfb-body">
+      <ellipse cx="78" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="122" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="34" cy="122" rx="11" ry="21" transform="rotate(22 34 122)" fill="#3AA597"/>
+    <ellipse cx="166" cy="122" rx="11" ry="21" transform="rotate(-22 166 122)" fill="#3AA597"/>
+      <path d="M98 31 C 92 18 104 10 112 15 C 119 20 113 30 105 26" fill="none" stroke="#2B8A7E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M100 30 C 146 30 170 64 170 108 C 170 150 142 174 100 174 C 58 174 30 150 30 108 C 30 64 54 30 100 30 Z" fill="#3AA597"/>
+      <path d="M150 70 C 166 92 168 128 152 150 C 140 166 122 172 104 173 C 130 166 150 146 154 116 C 156 98 154 84 150 70 Z" fill="#2B8A7E" opacity=".55"/>
+      <ellipse cx="100" cy="140" rx="42" ry="28" fill="#FFF3E2"/>
+      <g transform="translate(100 145) scale(0.9)"><g class="bfb-heart">
+    <path d="M0 9 C -3 4 -16 -1 -16 -11 C -16 -18 -10 -22 -5 -22 C -2 -22 0 -20 0 -17 C 0 -20 2 -22 5 -22 C 10 -22 16 -18 16 -11 C 16 -1 3 4 0 9 Z" fill="#EC6A4F"/>
+    <path d="M-10 -14 C -10 -17 -8 -18 -6 -18" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity=".85"/></g></g>
+      <g transform="translate(0 -7)"><g class="bfb-eyes">
+    <ellipse cx="80" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <ellipse cx="120" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <circle cx="83.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="123.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="77.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="117.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/></g><ellipse cx="64" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><ellipse cx="136" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><path d="M87 105 Q100 119 113 105" fill="none" stroke="#15302D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </g>
+  </svg></span>Best Friend Health Buddy</div><div class="doc">Blood Pressure & Pulse Log</div></div><div class="inner"><h2>How to take a good reading</h2>
+      <div style="display:grid;gap:6px">
+      <div class="row"><span class="num">1</span><p style="margin:5px 0 0">Sit in a chair with your back supported and both feet flat on the floor. Legs uncrossed.</p></div><div class="row"><span class="num">2</span><p style="margin:5px 0 0">Rest quietly for 5 minutes first. No coffee, smoking or exercise in the 30 minutes before.</p></div><div class="row"><span class="num">3</span><p style="margin:5px 0 0">Rest your arm on a table so the cuff sits at the level of your heart, on bare skin. Don’t talk.</p></div><div class="row"><span class="num">4</span><p style="margin:5px 0 0">Take two readings about a minute apart, morning and evening, at about the same times each day. Write down both, and the pulse.</p></div>
+      </div>
+      <h2 style="margin-top:12px">What the numbers mean</h2>
+      <table>
+        <thead><tr><th>American Heart Association category</th><th>Top number</th><th></th><th>Bottom number</th></tr></thead>
+        <tbody>
+          <tr><td>Normal</td><td>less than 120</td><td>and</td><td>less than 80</td></tr>
+          <tr><td>Elevated</td><td>120 to 129</td><td>and</td><td>less than 80</td></tr>
+          <tr><td>High blood pressure, stage 1</td><td>130 to 139</td><td>or</td><td>80 to 89</td></tr>
+          <tr><td>High blood pressure, stage 2</td><td>140 or higher</td><td>or</td><td>90 or higher</td></tr>
+          <tr><td><strong>Very high (severe)</strong></td><td><strong>higher than 180</strong></td><td>and/or</td><td><strong>higher than 120</strong></td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:6px"><strong>NHS (UK):</strong> a home reading of <strong>135/85 or more</strong> is high (140/90 at a clinic). A reading <strong>under 90/60</strong> is low; see your GP if you keep getting dizziness or fainting.</p>
+      <div class="alert" style="margin-top:6px"><strong>Above 180/120?</strong> Sit quietly for a few minutes and measure again. If it is still that high, contact your doctor right away. If you also have chest pain, shortness of breath, back pain, numbness or weakness, a change in vision or difficulty speaking, <strong>call 911 (US) or 999 (UK) now</strong>. Don’t wait to see if it comes down.</div>
+      <p style="margin-top:6px"><strong>Pulse:</strong> the usual resting range for adults is 60 to 100 beats a minute. Lower can be normal for fit people and on some heart medicines. Mention anything new to your doctor.</p>
+      <p class="small" style="margin-top:auto">Sources: American Heart Association (heart.org/bplevels; All About Heart Rate); NHS, Blood pressure test and Low blood pressure (nhs.uk). Your doctor’s target comes first.</p></div>
+<div class="foot"><span>Not medical advice. A personal record to share with your doctor. In an emergency call 911 (US), 999 (UK) or your local emergency number.</span><span style="white-space:nowrap">Page 2 of 8</span></div></section>
+<section class="page "><div class="top"><div class="brand"><span class="b"><svg class="bfb bfb-stand bfb-mood-good" aria-hidden="true" focusable="false" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="100" cy="192" rx="52" ry="6" fill="#15302D" opacity=".08"/>
+    <g class="bfb-body">
+      <ellipse cx="78" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="122" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="34" cy="122" rx="11" ry="21" transform="rotate(22 34 122)" fill="#3AA597"/>
+    <ellipse cx="166" cy="122" rx="11" ry="21" transform="rotate(-22 166 122)" fill="#3AA597"/>
+      <path d="M98 31 C 92 18 104 10 112 15 C 119 20 113 30 105 26" fill="none" stroke="#2B8A7E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M100 30 C 146 30 170 64 170 108 C 170 150 142 174 100 174 C 58 174 30 150 30 108 C 30 64 54 30 100 30 Z" fill="#3AA597"/>
+      <path d="M150 70 C 166 92 168 128 152 150 C 140 166 122 172 104 173 C 130 166 150 146 154 116 C 156 98 154 84 150 70 Z" fill="#2B8A7E" opacity=".55"/>
+      <ellipse cx="100" cy="140" rx="42" ry="28" fill="#FFF3E2"/>
+      <g transform="translate(100 145) scale(0.9)"><g class="bfb-heart">
+    <path d="M0 9 C -3 4 -16 -1 -16 -11 C -16 -18 -10 -22 -5 -22 C -2 -22 0 -20 0 -17 C 0 -20 2 -22 5 -22 C 10 -22 16 -18 16 -11 C 16 -1 3 4 0 9 Z" fill="#EC6A4F"/>
+    <path d="M-10 -14 C -10 -17 -8 -18 -6 -18" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity=".85"/></g></g>
+      <g transform="translate(0 -7)"><g class="bfb-eyes">
+    <ellipse cx="80" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <ellipse cx="120" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <circle cx="83.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="123.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="77.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="117.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/></g><ellipse cx="64" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><ellipse cx="136" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><path d="M87 105 Q100 119 113 105" fill="none" stroke="#15302D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </g>
+  </svg></span>Best Friend Health Buddy</div><div class="doc">Blood Pressure & Pulse Log</div></div><div class="inner"><h2>Week 1 <span class="small" style="font-family:Atkinson;font-weight:400">Week starting ____________</span></h2>
+    <p class="small">Two readings a minute apart, morning and evening. Write both. Sit and rest for 5 minutes first.</p>
+    <table style="flex:1">
+      <thead><tr><th style="width:15%">Day</th><th>Morning<br>reading 1</th><th>Morning<br>reading 2</th><th style="width:9%">Pulse</th><th>Evening<br>reading 1</th><th>Evening<br>reading 2</th><th style="width:9%">Pulse</th></tr></thead>
+      <tbody><tr style="height:0.93in"><td style="font-weight:700">Monday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Tuesday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Wednesday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Thursday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Friday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Saturday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Sunday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr></tbody>
+    </table>
+    <div style="margin-top:10px"><div class="small" style="font-weight:700">Notes this week (how I felt, missed doses, anything unusual)</div><div class="lines"><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div></div></div></div>
+<div class="foot"><span>Not medical advice. A personal record to share with your doctor. In an emergency call 911 (US), 999 (UK) or your local emergency number.</span><span style="white-space:nowrap">Page 3 of 8</span></div></section>
+<section class="page "><div class="top"><div class="brand"><span class="b"><svg class="bfb bfb-stand bfb-mood-good" aria-hidden="true" focusable="false" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="100" cy="192" rx="52" ry="6" fill="#15302D" opacity=".08"/>
+    <g class="bfb-body">
+      <ellipse cx="78" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="122" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="34" cy="122" rx="11" ry="21" transform="rotate(22 34 122)" fill="#3AA597"/>
+    <ellipse cx="166" cy="122" rx="11" ry="21" transform="rotate(-22 166 122)" fill="#3AA597"/>
+      <path d="M98 31 C 92 18 104 10 112 15 C 119 20 113 30 105 26" fill="none" stroke="#2B8A7E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M100 30 C 146 30 170 64 170 108 C 170 150 142 174 100 174 C 58 174 30 150 30 108 C 30 64 54 30 100 30 Z" fill="#3AA597"/>
+      <path d="M150 70 C 166 92 168 128 152 150 C 140 166 122 172 104 173 C 130 166 150 146 154 116 C 156 98 154 84 150 70 Z" fill="#2B8A7E" opacity=".55"/>
+      <ellipse cx="100" cy="140" rx="42" ry="28" fill="#FFF3E2"/>
+      <g transform="translate(100 145) scale(0.9)"><g class="bfb-heart">
+    <path d="M0 9 C -3 4 -16 -1 -16 -11 C -16 -18 -10 -22 -5 -22 C -2 -22 0 -20 0 -17 C 0 -20 2 -22 5 -22 C 10 -22 16 -18 16 -11 C 16 -1 3 4 0 9 Z" fill="#EC6A4F"/>
+    <path d="M-10 -14 C -10 -17 -8 -18 -6 -18" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity=".85"/></g></g>
+      <g transform="translate(0 -7)"><g class="bfb-eyes">
+    <ellipse cx="80" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <ellipse cx="120" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <circle cx="83.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="123.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="77.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="117.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/></g><ellipse cx="64" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><ellipse cx="136" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><path d="M87 105 Q100 119 113 105" fill="none" stroke="#15302D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </g>
+  </svg></span>Best Friend Health Buddy</div><div class="doc">Blood Pressure & Pulse Log</div></div><div class="inner"><h2>Week 2 <span class="small" style="font-family:Atkinson;font-weight:400">Week starting ____________</span></h2>
+    <p class="small">Two readings a minute apart, morning and evening. Write both. Sit and rest for 5 minutes first.</p>
+    <table style="flex:1">
+      <thead><tr><th style="width:15%">Day</th><th>Morning<br>reading 1</th><th>Morning<br>reading 2</th><th style="width:9%">Pulse</th><th>Evening<br>reading 1</th><th>Evening<br>reading 2</th><th style="width:9%">Pulse</th></tr></thead>
+      <tbody><tr style="height:0.93in"><td style="font-weight:700">Monday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Tuesday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Wednesday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Thursday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Friday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Saturday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Sunday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr></tbody>
+    </table>
+    <div style="margin-top:10px"><div class="small" style="font-weight:700">Notes this week (how I felt, missed doses, anything unusual)</div><div class="lines"><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div></div></div></div>
+<div class="foot"><span>Not medical advice. A personal record to share with your doctor. In an emergency call 911 (US), 999 (UK) or your local emergency number.</span><span style="white-space:nowrap">Page 4 of 8</span></div></section>
+<section class="page "><div class="top"><div class="brand"><span class="b"><svg class="bfb bfb-stand bfb-mood-good" aria-hidden="true" focusable="false" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="100" cy="192" rx="52" ry="6" fill="#15302D" opacity=".08"/>
+    <g class="bfb-body">
+      <ellipse cx="78" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="122" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="34" cy="122" rx="11" ry="21" transform="rotate(22 34 122)" fill="#3AA597"/>
+    <ellipse cx="166" cy="122" rx="11" ry="21" transform="rotate(-22 166 122)" fill="#3AA597"/>
+      <path d="M98 31 C 92 18 104 10 112 15 C 119 20 113 30 105 26" fill="none" stroke="#2B8A7E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M100 30 C 146 30 170 64 170 108 C 170 150 142 174 100 174 C 58 174 30 150 30 108 C 30 64 54 30 100 30 Z" fill="#3AA597"/>
+      <path d="M150 70 C 166 92 168 128 152 150 C 140 166 122 172 104 173 C 130 166 150 146 154 116 C 156 98 154 84 150 70 Z" fill="#2B8A7E" opacity=".55"/>
+      <ellipse cx="100" cy="140" rx="42" ry="28" fill="#FFF3E2"/>
+      <g transform="translate(100 145) scale(0.9)"><g class="bfb-heart">
+    <path d="M0 9 C -3 4 -16 -1 -16 -11 C -16 -18 -10 -22 -5 -22 C -2 -22 0 -20 0 -17 C 0 -20 2 -22 5 -22 C 10 -22 16 -18 16 -11 C 16 -1 3 4 0 9 Z" fill="#EC6A4F"/>
+    <path d="M-10 -14 C -10 -17 -8 -18 -6 -18" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity=".85"/></g></g>
+      <g transform="translate(0 -7)"><g class="bfb-eyes">
+    <ellipse cx="80" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <ellipse cx="120" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <circle cx="83.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="123.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="77.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="117.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/></g><ellipse cx="64" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><ellipse cx="136" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><path d="M87 105 Q100 119 113 105" fill="none" stroke="#15302D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </g>
+  </svg></span>Best Friend Health Buddy</div><div class="doc">Blood Pressure & Pulse Log</div></div><div class="inner"><h2>Week 3 <span class="small" style="font-family:Atkinson;font-weight:400">Week starting ____________</span></h2>
+    <p class="small">Two readings a minute apart, morning and evening. Write both. Sit and rest for 5 minutes first.</p>
+    <table style="flex:1">
+      <thead><tr><th style="width:15%">Day</th><th>Morning<br>reading 1</th><th>Morning<br>reading 2</th><th style="width:9%">Pulse</th><th>Evening<br>reading 1</th><th>Evening<br>reading 2</th><th style="width:9%">Pulse</th></tr></thead>
+      <tbody><tr style="height:0.93in"><td style="font-weight:700">Monday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Tuesday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Wednesday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Thursday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Friday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Saturday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Sunday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr></tbody>
+    </table>
+    <div style="margin-top:10px"><div class="small" style="font-weight:700">Notes this week (how I felt, missed doses, anything unusual)</div><div class="lines"><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div></div></div></div>
+<div class="foot"><span>Not medical advice. A personal record to share with your doctor. In an emergency call 911 (US), 999 (UK) or your local emergency number.</span><span style="white-space:nowrap">Page 5 of 8</span></div></section>
+<section class="page "><div class="top"><div class="brand"><span class="b"><svg class="bfb bfb-stand bfb-mood-good" aria-hidden="true" focusable="false" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="100" cy="192" rx="52" ry="6" fill="#15302D" opacity=".08"/>
+    <g class="bfb-body">
+      <ellipse cx="78" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="122" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="34" cy="122" rx="11" ry="21" transform="rotate(22 34 122)" fill="#3AA597"/>
+    <ellipse cx="166" cy="122" rx="11" ry="21" transform="rotate(-22 166 122)" fill="#3AA597"/>
+      <path d="M98 31 C 92 18 104 10 112 15 C 119 20 113 30 105 26" fill="none" stroke="#2B8A7E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M100 30 C 146 30 170 64 170 108 C 170 150 142 174 100 174 C 58 174 30 150 30 108 C 30 64 54 30 100 30 Z" fill="#3AA597"/>
+      <path d="M150 70 C 166 92 168 128 152 150 C 140 166 122 172 104 173 C 130 166 150 146 154 116 C 156 98 154 84 150 70 Z" fill="#2B8A7E" opacity=".55"/>
+      <ellipse cx="100" cy="140" rx="42" ry="28" fill="#FFF3E2"/>
+      <g transform="translate(100 145) scale(0.9)"><g class="bfb-heart">
+    <path d="M0 9 C -3 4 -16 -1 -16 -11 C -16 -18 -10 -22 -5 -22 C -2 -22 0 -20 0 -17 C 0 -20 2 -22 5 -22 C 10 -22 16 -18 16 -11 C 16 -1 3 4 0 9 Z" fill="#EC6A4F"/>
+    <path d="M-10 -14 C -10 -17 -8 -18 -6 -18" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity=".85"/></g></g>
+      <g transform="translate(0 -7)"><g class="bfb-eyes">
+    <ellipse cx="80" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <ellipse cx="120" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <circle cx="83.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="123.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="77.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="117.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/></g><ellipse cx="64" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><ellipse cx="136" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><path d="M87 105 Q100 119 113 105" fill="none" stroke="#15302D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </g>
+  </svg></span>Best Friend Health Buddy</div><div class="doc">Blood Pressure & Pulse Log</div></div><div class="inner"><h2>Week 4 <span class="small" style="font-family:Atkinson;font-weight:400">Week starting ____________</span></h2>
+    <p class="small">Two readings a minute apart, morning and evening. Write both. Sit and rest for 5 minutes first.</p>
+    <table style="flex:1">
+      <thead><tr><th style="width:15%">Day</th><th>Morning<br>reading 1</th><th>Morning<br>reading 2</th><th style="width:9%">Pulse</th><th>Evening<br>reading 1</th><th>Evening<br>reading 2</th><th style="width:9%">Pulse</th></tr></thead>
+      <tbody><tr style="height:0.93in"><td style="font-weight:700">Monday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Tuesday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Wednesday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Thursday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Friday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Saturday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr><tr style="height:0.93in"><td style="font-weight:700">Sunday</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</td><td></td></tr></tbody>
+    </table>
+    <div style="margin-top:10px"><div class="small" style="font-weight:700">Notes this week (how I felt, missed doses, anything unusual)</div><div class="lines"><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div></div></div></div>
+<div class="foot"><span>Not medical advice. A personal record to share with your doctor. In an emergency call 911 (US), 999 (UK) or your local emergency number.</span><span style="white-space:nowrap">Page 6 of 8</span></div></section>
+<section class="page "><div class="top"><div class="brand"><span class="b"><svg class="bfb bfb-stand bfb-mood-good" aria-hidden="true" focusable="false" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="100" cy="192" rx="52" ry="6" fill="#15302D" opacity=".08"/>
+    <g class="bfb-body">
+      <ellipse cx="78" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="122" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="34" cy="122" rx="11" ry="21" transform="rotate(22 34 122)" fill="#3AA597"/>
+    <ellipse cx="166" cy="122" rx="11" ry="21" transform="rotate(-22 166 122)" fill="#3AA597"/>
+      <path d="M98 31 C 92 18 104 10 112 15 C 119 20 113 30 105 26" fill="none" stroke="#2B8A7E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M100 30 C 146 30 170 64 170 108 C 170 150 142 174 100 174 C 58 174 30 150 30 108 C 30 64 54 30 100 30 Z" fill="#3AA597"/>
+      <path d="M150 70 C 166 92 168 128 152 150 C 140 166 122 172 104 173 C 130 166 150 146 154 116 C 156 98 154 84 150 70 Z" fill="#2B8A7E" opacity=".55"/>
+      <ellipse cx="100" cy="140" rx="42" ry="28" fill="#FFF3E2"/>
+      <g transform="translate(100 145) scale(0.9)"><g class="bfb-heart">
+    <path d="M0 9 C -3 4 -16 -1 -16 -11 C -16 -18 -10 -22 -5 -22 C -2 -22 0 -20 0 -17 C 0 -20 2 -22 5 -22 C 10 -22 16 -18 16 -11 C 16 -1 3 4 0 9 Z" fill="#EC6A4F"/>
+    <path d="M-10 -14 C -10 -17 -8 -18 -6 -18" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity=".85"/></g></g>
+      <g transform="translate(0 -7)"><g class="bfb-eyes">
+    <ellipse cx="80" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <ellipse cx="120" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <circle cx="83.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="123.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="77.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="117.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/></g><ellipse cx="64" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><ellipse cx="136" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><path d="M87 105 Q100 119 113 105" fill="none" stroke="#15302D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </g>
+  </svg></span>Best Friend Health Buddy</div><div class="doc">Blood Pressure & Pulse Log</div></div><div class="inner"><h2>Summary for my doctor</h2>
+      <p>Add up each column and divide by the number of readings to get an average. Or type your readings into the Blood Pressure Log on the members page and it does the maths.</p>
+      <table>
+        <thead><tr><th>Week</th><th>Morning average</th><th>Evening average</th><th>Average pulse</th><th>Highest reading</th><th>Lowest reading</th></tr></thead>
+        <tbody><tr style="height:0.62in"><td style="font-weight:700">Week 1</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.62in"><td style="font-weight:700">Week 2</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.62in"><td style="font-weight:700">Week 3</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.62in"><td style="font-weight:700">Week 4</td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+      </table>
+      <h3 style="margin-top:16px">Medicines I took for blood pressure, and any I missed</h3><div class="lines"><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div></div>
+      <h3>Symptoms I noticed (dizziness, headaches, swollen ankles...)</h3><div class="lines"><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div></div>
+      <h3>My questions for the doctor</h3><div class="lines"><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div><div class="line" style="height:30px"></div></div>
+      <p class="small" style="margin-top:auto">Bring this log and your monitor to the appointment, so the practice can check the monitor reads correctly.</p></div>
+<div class="foot"><span>Not medical advice. A personal record to share with your doctor. In an emergency call 911 (US), 999 (UK) or your local emergency number.</span><span style="white-space:nowrap">Page 7 of 8</span></div></section>
+<section class="page "><div class="top"><div class="brand"><span class="b"><svg class="bfb bfb-stand bfb-mood-good" aria-hidden="true" focusable="false" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="100" cy="192" rx="52" ry="6" fill="#15302D" opacity=".08"/>
+    <g class="bfb-body">
+      <ellipse cx="78" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="122" cy="180" rx="17" ry="10" fill="#2B8A7E"/>
+      <ellipse cx="34" cy="122" rx="11" ry="21" transform="rotate(22 34 122)" fill="#3AA597"/>
+    <ellipse cx="166" cy="122" rx="11" ry="21" transform="rotate(-22 166 122)" fill="#3AA597"/>
+      <path d="M98 31 C 92 18 104 10 112 15 C 119 20 113 30 105 26" fill="none" stroke="#2B8A7E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M100 30 C 146 30 170 64 170 108 C 170 150 142 174 100 174 C 58 174 30 150 30 108 C 30 64 54 30 100 30 Z" fill="#3AA597"/>
+      <path d="M150 70 C 166 92 168 128 152 150 C 140 166 122 172 104 173 C 130 166 150 146 154 116 C 156 98 154 84 150 70 Z" fill="#2B8A7E" opacity=".55"/>
+      <ellipse cx="100" cy="140" rx="42" ry="28" fill="#FFF3E2"/>
+      <g transform="translate(100 145) scale(0.9)"><g class="bfb-heart">
+    <path d="M0 9 C -3 4 -16 -1 -16 -11 C -16 -18 -10 -22 -5 -22 C -2 -22 0 -20 0 -17 C 0 -20 2 -22 5 -22 C 10 -22 16 -18 16 -11 C 16 -1 3 4 0 9 Z" fill="#EC6A4F"/>
+    <path d="M-10 -14 C -10 -17 -8 -18 -6 -18" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity=".85"/></g></g>
+      <g transform="translate(0 -7)"><g class="bfb-eyes">
+    <ellipse cx="80" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <ellipse cx="120" cy="89" rx="9.5" ry="12" fill="#15302D"/>
+    <circle cx="83.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="123.5" cy="84" r="3.6" fill="#FFFFFF"/>
+    <circle cx="77.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="117.5" cy="94" r="1.6" fill="#FFFFFF" opacity=".8"/></g><ellipse cx="64" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><ellipse cx="136" cy="105" rx="9" ry="6" fill="#F59A84" opacity=".85"/><path d="M87 105 Q100 119 113 105" fill="none" stroke="#15302D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </g>
+  </svg></span>Best Friend Health Buddy</div><div class="doc">Blood Pressure & Pulse Log</div></div><div class="inner"><h2>Readings that worried me</h2>
+      <p>Write down any reading above 180/120 or below 90/60, or any time you felt unwell, and what you did.</p>
+      <table>
+        <thead><tr><th style="width:16%">Date</th><th style="width:12%">Time</th><th style="width:16%">Reading</th><th>How I felt</th><th>What I did</th></tr></thead>
+        <tbody><tr style="height:0.6in"><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+      </table>
+      <div class="grid2" style="margin-top:14px">
+        <div class="alert"><strong>Call 911 (US) or 999 (UK)</strong> for chest pain, shortness of breath, weakness or numbness, a drooping face, difficulty speaking or a sudden change in vision, whatever the reading.</div>
+        <div class="ok"><strong>Contact your doctor</strong> if readings stay above your target, or if you feel dizzy, faint or unwell after a change in medicine.</div>
+      </div></div>
+<div class="foot"><span>Not medical advice. A personal record to share with your doctor. In an emergency call 911 (US), 999 (UK) or your local emergency number.</span><span style="white-space:nowrap">Page 8 of 8</span></div></section></body></html>

@@ -1,0 +1,74 @@
+[
+  { "topic": "About today’s visit", "items": [
+    "What do you think is causing this?",
+    "Is this something to worry about, or something to keep an eye on?",
+    "What should I do at home, and what should I avoid?",
+    "Which signs mean I should call you, and which mean I should call for emergency help?",
+    "When should I expect to feel better?",
+    "Do I need another appointment, and when?",
+    "Who do I contact if I have a question after today?",
+    "Can you write down the main points for me?",
+    "Is there a leaflet or trusted website where I can read more?",
+    "Can my family member join the next appointment or call?"
+  ]},
+  { "topic": "My medicines", "items": [
+    "What is each of my medicines for?",
+    "Are all of my medicines still needed?",
+    "Could any of my medicines be causing how I feel?",
+    "What should I do if I miss a dose?",
+    "Should I take this with food, and at what time of day?",
+    "Are there foods, drinks or other medicines I should avoid with this?",
+    "What side effects should I look out for?",
+    "Is there a simpler way to take my medicines, such as fewer times a day?",
+    "Can my pharmacist put my tablets in a blister pack or easier bottles?",
+    "Is there a cheaper version of this medicine?"
+  ]},
+  { "topic": "Blood pressure and heart", "items": [
+    "What blood pressure should I aim for, at home and in the clinic?",
+    "How often should I check my blood pressure at home, and when?",
+    "Is my home monitor accurate? Can you check it against yours?",
+    "What do my readings over the last few weeks tell you?",
+    "What should I do if my reading is very high or very low?",
+    "Should I be worried about my pulse?",
+    "Do I need my cholesterol checked, and how often?",
+    "What could I change at home that would help my blood pressure the most?",
+    "What symptoms of a heart attack or stroke should I know?",
+    "How much salt is too much for me?"
+  ]},
+  { "topic": "Tests and results", "items": [
+    "What is this test for?",
+    "Do I need to prepare, for example by not eating?",
+    "When and how will I get the results?",
+    "What do my results mean in plain words?",
+    "Are my results normal for my age?",
+    "Has anything changed since my last results?",
+    "What happens next if the result is not normal?",
+    "Can I have a copy of my results?",
+    "Are there any screening tests I am due for?",
+    "Which vaccines should I have this year?"
+  ]},
+  { "topic": "A new symptom or problem", "items": [
+    "Could this be linked to a condition I already have?",
+    "Could this be a side effect of one of my medicines?",
+    "Should I keep a diary of this symptom, and what should I write down?",
+    "What can I try at home first?",
+    "Do I need to see a specialist?",
+    "What are my treatment options, and what are the pros and cons of each?",
+    "What happens if I wait and do nothing for now?",
+    "Will this affect my driving, travel or daily activities?",
+    "How long will treatment take to work?",
+    "What should make me come back sooner?"
+  ]},
+  { "topic": "Staying well", "items": [
+    "Is my weight, or my waist size, healthy for me?",
+    "What kind of activity is safe for me, and how much?",
+    "I sometimes feel unsteady. Could I be at risk of a fall?",
+    "Should I have my eyes, hearing or feet checked?",
+    "I’m not sleeping well. What could help?",
+    "I’ve been feeling low or lonely. Who could I talk to?",
+    "I’ve noticed changes in my memory. Should I be checked?",
+    "How much water should I drink each day with my conditions?",
+    "Is there a local group, class or service that could help me?",
+    "What is the one thing you would most like me to work on before my next visit?"
+  ]}
+]

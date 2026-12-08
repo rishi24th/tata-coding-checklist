@@ -1,0 +1,31 @@
+project:
+  name: "Best Friend Health Buddy"
+  slug: "best-friend-health-buddy"
+  domain: "best-friend-health-buddy.vercel.app"
+  status: "live, QA green 2026-10-16"
+audience:
+  primary: "US/UK adults 50+ (many 60-75) managing everyday health"
+  market: "US and UK"
+  skill_level: "not tech-savvy, many with weaker eyesight"
+transformation: >
+  Help adults over 50 who already know what they "should" do for their health move from scattered readings,
+  missed pills and a blank mind at the doctor's to a 60-second daily check-in with a friendly buddy, a clean
+  record of their numbers and one tidy page for every appointment, without apps, accounts or tech skills.
+positioning:
+  promise: "A friendly buddy that asks every day, and one page for the doctor."
+  tagline: "One minute a day. A friend who remembers."
+  exclusions:
+    - "no earnings guarantee"
+    - "no invented testimonials"
+    - "not medical advice, no diagnosis, not a medical device, does not monitor health"
+offer:
+  standard_price_usd: 326   # value stack total (sum of individual values), not a former price
+  founding_price_usd: 47    # read from the live Stripe payment link
+  billing: "one time"
+  separate_addons: []
+products: "see launch-state.md"
+design: "see docs/design-ledger-entry.md"
+routes:
+  landing: "/"
+  vsl: "/vsl"
+  thank_you: "/thank-you"

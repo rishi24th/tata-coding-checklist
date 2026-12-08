@@ -1,0 +1,66 @@
+{
+  "keyQuestions": [
+    { "id": "fallen", "q": "Have you fallen in the past year?" },
+    { "id": "unsteady", "q": "Do you feel unsteady when you stand or walk?" },
+    { "id": "worry", "q": "Do you worry about falling?" }
+  ],
+  "rooms": [
+    { "id": "floors", "room": "Floors and hallways", "items": [
+      "Paths through every room are clear of boxes, shoes, papers and cords",
+      "Loose rugs are removed, or held down with non-slip backing or tape",
+      "Electrical and phone cords run along the wall, not across walking paths",
+      "Spills are wiped up straight away; there are no shiny, slippery floors",
+      "Furniture is placed so you never have to squeeze past it"
+    ]},
+    { "id": "stairs", "room": "Stairs and steps", "items": [
+      "Nothing is ever left on the stairs",
+      "Every step is firm and even; loose carpet or broken edges are fixed",
+      "There is a sturdy handrail, ideally on both sides, along the full length",
+      "There is a light at the top and the bottom, with a switch at each end",
+      "Step edges are easy to see (a contrasting strip helps if eyesight is weaker)"
+    ]},
+    { "id": "bathroom", "room": "Bathroom", "items": [
+      "There is a non-slip mat or strips in the bath or shower",
+      "There is a grab bar by the bath or shower, and by the toilet if you need it",
+      "A night light lights the way from the bed to the toilet",
+      "Things you use every day are within easy reach, without bending or stretching",
+      "The bathroom door can be opened from outside if someone needs to help you"
+    ]},
+    { "id": "bedroom", "room": "Bedroom", "items": [
+      "There is a lamp you can reach from bed, before you get up",
+      "The path from the bed to the door and toilet is clear and lit at night",
+      "The bed is at a height where your feet rest flat on the floor when you sit",
+      "A phone or alarm is within reach of the bed",
+      "You sit on the side of the bed for a moment before standing up"
+    ]},
+    { "id": "kitchen", "room": "Kitchen", "items": [
+      "Things you use often are on lower shelves, about waist height",
+      "If you must reach high, you use a steady step stool with a handle, never a chair",
+      "Spills and dropped food are cleaned up straight away",
+      "There is good, even light over the worktops and cooker",
+      "You can sit down if you need to rest while cooking"
+    ]},
+    { "id": "living", "room": "Living room", "items": [
+      "Chairs have arms and are firm enough to stand up from easily",
+      "Lamps and switches are easy to reach as you enter the room",
+      "There are no low tables, footstools or pet beds in walking paths",
+      "A phone is within reach of your usual chair",
+      "Cords from lamps, TV and heaters are tucked away"
+    ]},
+    { "id": "outside", "room": "Entrances and outside", "items": [
+      "The front door, path and steps are well lit at night",
+      "Outdoor steps have a handrail and an even surface",
+      "Leaves, moss, ice and snow are cleared from paths, or someone helps with this",
+      "You can find and use your keys easily in the dark (a key light helps)",
+      "There is a place to put bags down while you open the door"
+    ]},
+    { "id": "you", "room": "You", "items": [
+      "You have had your eyes checked in the last year",
+      "Your doctor or pharmacist has reviewed all your medicines in the last year, including any that make you sleepy or dizzy",
+      "You wear well-fitting shoes or slippers with a back and a non-slip sole, indoors and out",
+      "You stand up slowly, especially after sitting or lying down for a while",
+      "You keep active in ways your doctor agrees with, to keep your legs and balance strong",
+      "You have a way to call for help if you fall and cannot get up (a phone you carry, or an alarm)"
+    ]}
+  ]
+}
