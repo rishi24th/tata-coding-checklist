@@ -137,5 +137,8 @@ Applied everything from the student's two appraisals (pasted by Rishi):
   lip-flap from `public/envelope.json`, 66 scenes anchored to spoken phrases (`tools/check_phrases.py` verifies),
   self-made music pad (`tools/music.py`, cleared method), rendered 2560x1440. Hosted on Google Drive, embedded via
   `NEXT_PUBLIC_VSL_VIDEO_URL` (Drive `/view` links are turned into `/preview` embeds).
+  **Live since 2026-12-09:** Drive file `1ka4LonFKK5fNbGKUxtgJC4H02LQoWXO0` is "Anyone with the link: Viewer";
+  Vercel env `NEXT_PUBLIC_VSL_VIDEO_URL` = its `/view` URL (Production). Checked in a fresh logged-out browser:
+  /vsl plays it (16:15). Drive can rate-limit playback on heavy traffic; move to YouTube unlisted before ads.
   Rebuild: `tools/gemini_tts.py` → `tools/envelope.py` → `tools/music.py <secs>` → `npx remotion render src/index.ts VSL out/x.mp4 --scale=1.33333334`.
 - Still not done: domain, support email address, Stripe redirect + key (above), a real test purchase.
